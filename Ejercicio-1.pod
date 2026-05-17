@@ -1,0 +1,10 @@
+
+Clasificador de envíos. Este código trata de una etiqueta de rastreo, el código procesa lo que le decimos y te dice que tipo de producto es y si es local o internacional.
+
+1. **Para pedir el dato:** Utilizo la función input para que el usuario pueda escribir su etiqueta en la consola.
+
+2. **Validación de seguridad:** Para asegurarme de que no dejen espacios en blanco o le den enter sin querer, use la estructura "if not etiqueta" asi el programa detecta el vacío, tira un mensaje de error y no se rompe.
+
+3. **Slicing:** Para sacar exactamente la categoría de en medio use el rebanado "[5:-3]". Esto recorta los primeros 5 caracteres (el año y el primer guion) y los últimos 3 (el último guion y el código del país). Así me quedo solo con la palabra del centro.
+
+4. **Decisión rápida:** Para decidir el tipo de ruta usé un "if/else" en una sola línea (operador ternario). Reviso si la etiqueta termina con las siglas de mi país ("SV"). Si sí, guarda "Ruta local", si es cualquier otra cosa, guarda "Ruta internacional".

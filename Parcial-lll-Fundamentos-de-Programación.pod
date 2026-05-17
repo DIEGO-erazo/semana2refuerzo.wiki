@@ -1,2 +1,0 @@
-Introducción:
-Este repositorio contiene la resolución del Tercer Examen Parcial de la asignatura de Fundamentos de Programación, enfocado en la implementación de funciones, manejo de arrays, cadenas de texto, inmutabilidad y buenas prácticas con Git.1. * **### # **
